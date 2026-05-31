@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile site</title>
+    <meta name="description" content="自分のことを紹介するプロフィールサイトです。">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <header id="header">
+        <h1 class="logo">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Profile">
+            </a>
+        </h1>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="navi">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#hobby">Hobby</a></li>
+                <li><a href="#skill">Skill</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="mainvisual">
+            <div class="inner wrapper-1080">
+                <div class="text">
+                    <p class="name"><span>KIRYU</span><br><span>KOJIMA</span></p>
+                </div>
+            </div>
+        </div>
+        <section id="profile" class="wrapper">
+            <h2 class="section-title">Profile</h2>
+            <div class="profile-content">
+                <img src="img/profile.png" alt="">
+                <div class="profile-text">
+                    <h3>小島 輝龍</h3>
+                    <p>生年月日: 2005年6月3日<br>血液型: B型<br>出身高校：宮崎工業高校</p>
+                </div>
+            </div>
+            <div class="about-area">
+                <ul class="about-content">
+                    <li>
+                        <div class="about-text">
+                            <h3>将来の夢・目標</h3>
+                            <p>情報処理安全確保支援士（セキスぺ）の取得</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="about-text">
+                            <h3>今取り組んでいるプロジェクト</h3>
+                            <p>オリジナルのSlack Botの開発</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="about-text">
+                            <h3>学校生活で頑張っていること</h3>
+                            <p>資格取得</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="about-text">
+                            <h3>自分の強み</h3>
+                            <p>計画性・継続力</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="hobby" class="wrapper">
+            <h2 class="section-title">Hobby</h2>
+            <ul class="hobby-item">
+                <li>
+                    <div class="img">
+                        <img src="img/hobby-game.png" alt="">
+                    </div>
+                    <p class="title">Game</p>
+                    <p>最近プレイした中で面白かったのは「デス・ストランディング」です</p>
+                </li>
+                <li>
+                    <div class="img">
+                        <img src="img/hobby-movie.png" alt="">
+                    </div>
+                    <p class="title">Movie</p>
+                    <p>映画を見始めるきっかけになったのは「イエスマン」です</p>
+                </li>
+                <li>
+                    <div class="img">
+                        <img src="img/hobby-reading.png" alt="">
+                    </div>
+                    <p class="title">Reading</p>
+                    <p>寝る前に少し読むのがルーティンです</p>
+                </li>
+            </ul>
+            <div class="movie-rank-container">
+                <h3 class="rank-title">個人的おすすめ映画ランキング</h3>
+                <div class="movie-item">
+                    <div class="movie-img">
+                        <img src="img/movie-rank1.jpg" alt="">
+                    </div>
+                    <div class="movie-text">
+                        <h3>1位：ショーシャンクの空に</h3>
+                        <p>妻殺しの罪で入所した元銀行員アンディーが、持ち前の知恵で職員の課題を解決し、刑務所内で一目置かれる存在になっていく。</p>
+                    </div>
+                </div>
+                <div class="movie-item">
+                    <div class="movie-img">
+                        <img src="img/movie-rank2.jpg" alt="">
+                    </div>
+                    <div class="movie-text">
+                        <h3>2位：天使にラブ・ソングを...</h3>
+                        <p>ウーピー・ゴールドバーグ主演の人気コメディ。ギャングに命を狙われ修道院に匿われることになったクラブ歌手のデロリスが、堅苦しい修道院の中で変革を起こしていく姿を描くハートフル・コメディ。</p>
+                    </div>
+                </div>
+                <div class="movie-item">
+                    <div class="movie-img">
+                        <img src="img/movie-rank3.jpg" alt="">
+                    </div>
+                    <div class="movie-text">
+                        <h3>3位：グリーンブック</h3>
+                        <p>人種差別が根強く残る南部へ、粗野なイタリア系用心棒と天才黒人ピアニストが旅行ガイド〈グリーンブック〉を頼りにツアーへ旅立つ。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="skill" class="wrapper">
+            <h2 class="section-title">Skill</h2>
+            <div class="skill-area">
+                <ul class="skill-content">
+                    <li>
+                        <div class="skill-text">
+                            <h3>資格取得</h3>
+                            <p>
+                                ・応用情報技術者試験 (AP)<br>
+                                ・基本情報技術者試験 (FE)<br>
+                                ・ITパスポート試験 (IP)
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="skill-text">
+                            <h3>技術・言語</h3>
+                            <p>
+                                ・Python
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <div class="top-box">
+            <div class="box">
+                <a class="btn" href="">HOME</a>
+            </div>
+        </div>
+    </main>
+    <footer id="footer">
+        <div class="inner wrapper">
+            <div class="logo">
+            <img src="img/logo.png" alt="">
+            </div>
+        <p class="copyright">©K.Kiryu</p>
+        </div>
+    </footer>
+</body>
+</html>

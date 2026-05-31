@@ -1,0 +1,453 @@
+@charset "UTF-8";
+/*-------------------------------------------
+Mainvisual
+-------------------------------------------*/
+.mainvisual {
+    background-image: url('../img/mainvisual.jpg');
+    background-size: cover;
+    background-position: center;
+    clip-path: polygon(0% 0%, 75% 0%, 100% 50%, 75% 100%, 0% 100%);
+    height: 90vh;
+    margin-bottom: 40px;
+}
+.mainvisual .inner {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.mainvisual .text .name {
+    font-size: 85px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.mainvisual .text .name span {
+    background-color: #fff;
+    opacity: 0.7;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.mainvisual .img {
+    max-width: 560px;
+}
+/*-------------------------------------------
+Profile
+-------------------------------------------*/
+#profile{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px 0;
+}
+#profile .profile-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 80px;
+}
+#profile img {
+    max-width: 360px;
+    margin-right: 60px;
+}
+#profile .profile-text h3 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+}
+#profile .profile-text p {
+    font-size: 24px;
+    line-height: 1.5;
+}
+#profile .about-area {
+    width: 100%;
+    text-align: center;
+}
+#profile .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+#profile .about-content li {
+    width: 50%;
+    height: auto;
+    margin-bottom: 50px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+#profile .about-content li .about-text {
+    width: 100%;
+    height: 100%;
+    padding: 10px 0;
+    box-sizing: border-box;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+}
+#profile .about-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #333;
+    border-left: solid 5px #777;
+    padding-left: 15px;
+}
+#profile .about-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333
+}
+/*-------------------------------------------
+Hobby
+-------------------------------------------*/
+#hobby {
+    margin-bottom: 80px;
+}
+#hobby .hobby-item {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 80px;
+}
+#hobby .hobby-item li {
+    width: 30%;
+    max-width: 250px;
+    margin-right: 5%;
+}
+#hobby .hobby-item li:last-child {
+    margin-right: 0;
+}
+#hobby .hobby-item li .img {
+    margin-bottom: 20px;
+}
+#hobby .hobby-item li .title {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    text-align: center;
+    border-left: solid 5px #777;
+}
+#hobby .hobby-item p {
+    font-size: 20px;
+}
+#hobby .movie-rank-container {
+    width: 100%;
+}
+#hobby .rank-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 60px;
+    text-align: center;
+    position: relative;
+    padding: 0 55px;
+}
+#hobby .rank-title:before, .rank-title:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    display: inline-block;
+    width: 45px;
+    height: 1px;
+    background-color: black;
+}
+#hobby .rank-title:before {
+    left:15%;
+}
+#hobby .rank-title:after {
+    right: 15%;
+}
+#hobby .movie-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+}
+#hobby .movie-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+#hobby .movie-img, .movie-text {
+    width: 50%;
+    box-sizing: border-box;
+}
+#hobby .movie-img {
+    display: flex;
+    justify-content: center;
+}
+#hobby .movie-img img {
+    width: 80%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+#hobby .movie-text {
+    padding: 0 40px;
+}
+#hobby .movie-text h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+#hobby .movie-text p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+/*-------------------------------------------
+Skill
+-------------------------------------------*/
+#skill .skill-area {
+    width: 100%;
+    text-align: center;
+}
+#skill .skill-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0 auto;
+}
+#skill .skill-content li {
+    width: 50%;
+    height: 100%;
+    margin-bottom: 50px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+#skill .skill-content li .skill-text {
+    width: auto;
+    height: 100%;
+    padding: 10px 0;
+    box-sizing: border-box;
+    color: #333;
+    display: block;
+    text-align: left;
+}
+#skill .skill-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #333;
+    border-left: solid 5px #777;
+    padding-left: 15px;
+}
+#skill .skill-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333
+}
+/*-------------------------------------------
+Top-box
+-------------------------------------------*/
+.top-box {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../img/bg.jpg);
+    background-color: rgba(212, 212, 212, 0.5);
+    background-blend-mode: lighten;
+    background-position: center top;
+    background-size: cover;
+}
+.top-box .box {
+    width: 100%;
+    max-width: 500px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 50px 0;
+    text-align: center;
+}
+.top-box .box .btn {
+    background-color: #fff;
+    display: inline-block;
+    font-size: 14px;
+    padding: 10px 30px;
+    position: relative;
+}
+.top-box .box .btn::after {
+    content: "";
+    width: 40px;
+    height: 1px;
+    background-color: #333;
+    position: absolute;
+    top: 20px;
+    right: -20px;
+}
+/*-------------------------------------------
+Footer
+-------------------------------------------*/
+#footer {
+    background-color: #fff;
+    padding: 10px 0;
+}
+#footer .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#footer .logo {
+    max-width: 130px;
+}
+#footer .copyright {
+    color: #000;
+    font-size: 12px;
+}
+/*-----------------------------------------------
+スマートフォン
+-----------------------------------------------*/
+@media screen and (max-width: 767px) {
+    /*-------------------------------------------
+    Mainvisual
+    -------------------------------------------*/
+    .mainvisual {
+        clip-path: polygon(0% 0%, 75% 0%, 100% 50%, 75% 100%, 0% 100%);
+        height: 75vh;
+    }
+    .mainvisual .inner {
+        padding-left: 15%; 
+    }
+    .mainvisual .text .name {
+        font-size: 40px; 
+        margin-bottom: 15px;
+    }
+    .mainvisual .text .name span {
+        margin-bottom: 5px;
+    }
+    /*-------------------------------------------
+    Profile
+    -------------------------------------------*/
+    #profile {
+        padding: 40px 0;
+    }
+    #profile .profile-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 60px;
+    }
+    #profile img {
+        max-width: 240px;
+        margin-right: 0;
+        margin-bottom: 30px; 
+    }
+    #profile .profile-text h3 {
+        font-size: 26px;
+    }
+    #profile .profile-text p {
+        font-size: 18px;
+    }
+    #profile .about-content {
+        flex-direction: column;
+    }
+    #profile .about-content li {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #profile .about-text h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    #profile .about-text p {
+        font-size: 16px;
+    }
+    /*-------------------------------------------
+    Hobby
+    -------------------------------------------*/
+    #hobby {
+        margin-bottom: 40px;
+    }
+    #hobby .hobby-item {
+        flex-direction: column;
+        align-items: center;
+    }
+    #hobby .hobby-item li {
+        width: 100%;
+        margin: 0 0 20px;
+    }
+    #hobby .hobby-item li .title{
+        font-size: 24px;
+    }
+    #hobby .hobby-item li:last-child {
+        margin-bottom: 0;
+    }
+    #hobby .hobby-item p {
+        font-size: 16px;
+    }
+    #hobby .rank-title {
+        font-size: 16px;
+    }
+    #hobby .rank-title:before {
+        left:0%;
+    }
+    #hobby .rank-title:after {
+        right: 0%;
+    }
+    #hobby .movie-item {
+        flex-direction: column; 
+        margin-bottom: 60px;
+    }
+    #hobby .movie-item:nth-child(even) {
+        flex-direction: column; 
+        margin-bottom: 60px;
+    }
+    #hobby .movie-img, .movie-text {
+        width: 100%;
+    }
+    #hobby .movie-img {
+        margin-bottom: 20px;
+    }
+    #hobby .movie-img img {
+        width: 100%;
+    }
+    #hobby .movie-text {
+        padding: 0 10px;
+        text-align: center;
+    }
+    #hobby .movie-text h3 {
+        font-size: 20px;
+    }
+    #hobby .movie-text p {
+        font-size: 16px;
+    }
+    /*-------------------------------------------
+    Skill
+    -------------------------------------------*/
+    #skill .skill-content {
+        flex-direction: column;
+    }
+    #skill .skill-content li {
+        width: 100%;
+        height: auto;
+        padding-left: 25%;
+        margin-bottom: 30px;
+        display: block;
+    }
+    #skill .skill-text h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    #skill .skill-text p {
+        font-size: 16px;
+    }
+    /*-------------------------------------------
+    Top-box
+    -------------------------------------------*/
+    .top-box {
+        height: auto;
+        padding: 20px;
+        background-position: center top;
+    }
+    .top-box .box .title {
+        font-size: 24px;
+    }
+    /*-------------------------------------------
+    Footer
+    -------------------------------------------*/
+    #footer {
+        padding: 15px 0;
+    }
+    #footer .logo {
+        max-width: 80px;
+    }
+}
